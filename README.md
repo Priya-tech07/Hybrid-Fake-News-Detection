@@ -16,7 +16,11 @@ https://hybrid-fake-news-detection-6fvvkdq4mhgu8l3s2ic2uz.streamlit.app/
 ![App UI](outputs/app_demo.png)
 
 ### 🔹 Prediction Output
-![Result](outputs/result_example.png)
+![Result](outputs/result_example_1.png)
+
+![Result](outputs/result_example_2.png)
+
+![Result](outputs/result_example_3.png)
 
 ---
 
