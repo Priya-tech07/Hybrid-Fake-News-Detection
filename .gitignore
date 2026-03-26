@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+# ignore raw data
+data/*
+!data/truth_log.csv
+
+# keep models
+!models/*.pkl
